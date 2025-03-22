@@ -1,1 +1,1 @@
-Yangon is a Eris Discord app framework based on TypesScript decorators.
+Yangon is a Eris Discord app framework based on TypeScript decorators.
